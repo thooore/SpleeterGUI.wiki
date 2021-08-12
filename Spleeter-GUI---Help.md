@@ -1,4 +1,4 @@
-## This page is a copy of [Maken It So Help](https://makenweb.com/spleeter_help.php) with some edited links, look there for more info
+## This page is a copy of [Maken It So Help](https://makenweb.com/spleeter_help.php) with some edited links. Look there for more up-to-date info!
 
 Spleeter GUI - help
 -------------------
