@@ -23,6 +23,8 @@ If you are having trouble getting things to work, see if there is an [issue](htt
 
 (You can also see if there is an issue that solves it on the [original GitHub project page](https://github.com/boy1dr/SpleeterGui/issues))
 
+There will probably be a popup saying s python.exe not
+
 Do not change the settings while the program is running.
 
 **Please notice that the NI Stem files created with this program can be a bit weird since they are not official files. They do not have any cover art and need to be analyzed in Traktor before they are played.**
