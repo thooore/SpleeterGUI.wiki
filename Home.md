@@ -11,6 +11,8 @@ Welcome to the SpleeterGUI wiki!
 
 You should do this even if you ran the original branch of [SpleeterGUI](https://github.com/boy1dr/SpleeterGui/), since you won't have the binaries needed for generating stems. It also makes sure you have an up-to-date version of Spleeter, since Deezer changed how the inputs are sent in version 2.1.0.
 
+If you want a similar program for Mac you should check out [Stemgen](https://github.com/axeldelafosse/stemgen) or [Spleet-It](https://github.com/Andrew5Pun/Spleet-It).
+
 ***
 
 ## Help & FAQ
