@@ -78,7 +78,7 @@ Creating a NI Stem overrides many of the settings in the program.
 
 * **Help and FAQ** - Opens [this wiki page](https://github.com/thooore/SpleeterGUI/wiki/Home) in a web browser.
 
-* **Check for SpleeterGUI updates** - Tries to access this GitHub repo to check if there is a newer version.
+* **Check for SpleeterGUI updates** - Tries to access this GitHub repo to check if there is a newer version. (Looks at [this file](https://raw.githubusercontent.com/thooore/SpleeterGUI/master/SpleeterGui/Properties/AssemblyInfo.cs))
 
 * **SpleeterGUI GitHub page** - Opens this [project's GitHub page](https://github.com/thooore/SpleeterGUI).
 
@@ -86,5 +86,4 @@ Creating a NI Stem overrides many of the settings in the program.
 
 ***
 
-The changes from the original SpleeterGUI project to this one can be seen by looking at the git history if you are interested in that sort of stuff.
-
+The changes from the original SpleeterGUI project to this one can be seen by looking at the [git diff](https://github.com/thooore/SpleeterGUI/compare/7a36b78...master) if you are interested in that sort of stuff.
