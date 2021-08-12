@@ -39,7 +39,7 @@ Do not change the settings while the program is running.
 
 * **Full bandwidth (16kHz High quality)** - Makes Spleeter perform separation up to 16kHz instead of 11kHz. You most likely want this enabled.
 
-* **Maximum song length** - I believe large files take up a lot of memory and can cause Spleeter to crash. Setting this allows Spleeter to only separate the first part of a large file to keep it from crashing. You most likely do not need to change this from 600 seconds.
+* **Maximum song length** - I believe large files take up a lot of memory and can cause Spleeter to crash. Setting this allows Spleeter to only separate the first part of a large file to keep it from crashing. You most likely do not need to change this from 600 seconds. (If you have very large files you might need to use something like [this](https://github.com/amo13/spleeter-wrapper) instead of this program)
 
 * **Save to** - Select where you want the output files to end up!
 
