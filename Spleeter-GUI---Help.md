@@ -159,6 +159,7 @@ For SpleeterGUI versions prior to 2.6...
 
 The first time it processes a song there will be a delay while spleeter downloads some resource files.  
 If there are no files in the output folder or you see error messages then something has gone wrong. The most usual case is your computer has not met the minimum requirements to run spleeter.
+
 If you are having troubles, Please check https://github.com/thooore/SpleeterGUI/issues to see if the anser is there otherwise create a new issue and I'll check it out.
 
 ----------------------------------------
