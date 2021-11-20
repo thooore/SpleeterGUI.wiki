@@ -61,6 +61,8 @@ Creating a NI Stem overrides many of the settings in the program.
 
 * **Remove Working Files** - Removes the intermediary `m4a` files that are created in the while making a stem file. The intermediary files are regular audio files that can be used into other software, but removing them should help keep your Traktor Collection a bit more clean.
 
+* **Save to 'stems' Folder** - Places your stems in a 'stems' folder so you can avoid Traktor importing non-stems into your collection. This way you can add only the 'stems' folder in Traktor's File Management settings.
+
 ### Toolbar
 
 #### File
