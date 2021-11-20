@@ -48,6 +48,8 @@ Do not change the settings while the program is running.
 
 * **Output codec** - Allows you to export different types of files from the program. `wav`-files are usually good if you want to use them in other software.
 
+* **Bitrate** - Allows you to change the bitrate for formats that support it (`mp3`, `ogg`, `m4a` and `wma`).
+
 
 ### NI Stem builder
 
